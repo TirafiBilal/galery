@@ -1,0 +1,175 @@
+h1{
+    margin-left:15px;
+    margin-top:35px;
+    color: skyblue;
+    text-transform: uppercase;
+}
+.name{
+    color: white;
+    text-transform: uppercase;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: relative;
+    left: 209px;
+    top: -73.5px;
+}
+img{
+    display: grid;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: gray;
+    height:277px;
+    width: 177px;
+    display: inline-block;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.dad{
+  margin-left: 111.5px;
+  margin-top: -115px;
+ }
+.header{
+    margin-top: 15px;
+    height:115px;
+    width: 87%;
+    margin-left: 79px;
+    border-radius: 55px;
+    display:flex;
+    justify-content:space-between;
+    background-color:slategray;
+}
+body{
+    margin-left:0px;
+    background-image: url(backgroundimg/bgcolor.jpg);
+}
+.logout{
+    background-color:skyblue;
+    text-decoration:none;
+    border: solid;
+    border-color: lightblue;
+    height: 59px;
+}
+.logout:hover{
+    background-color: lightblue;
+    color: skyblue;
+    border-color: snow;
+}
+a{
+    text-decoration:none;
+
+    color:black;
+    border-radius:15px;
+    position:relative;
+    top:0px;
+}
+.custum-file-upload {
+    position: relative;
+    left: 555px;
+    top: -115px;
+    height: 63px;
+    width: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    gap: 20px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid slategray;
+    background-color: skyblue;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0px 48px 35px -48px #e8e8e8;
+  }
+  
+  .custum-file-upload .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15px;
+  }
+  
+  .custum-file-upload .icon svg {
+    height: 45px;
+    position: relative;
+    top: 11px;
+    fill: slategray;
+  }
+  
+  .custum-file-upload .text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 5px;
+    left: 7px;
+  }
+  
+  .custum-file-upload .text span {
+    font-weight: 400;
+    color: slategray;
+  }
+  
+  .custum-file-upload input {
+    display: none;
+  }
+  .button {
+    position: relative;
+    width: 150px;
+    height: 40px;
+    left: 675px;
+    top: -195px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: 1px solid skyblue;
+    background-color: skyblue;
+    overflow: hidden;
+  }
+  
+  .button, .button__icon, .button__text {
+    transition: all 0.3s;
+  }
+  
+  .button .button__text {
+    transform: translateX(22px);
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .button .button__icon {
+    position: absolute;
+    transform: translateX(109px);
+    height: 100%;
+    width: 39px;
+    background-color: skyblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .button .svg {
+    width: 20px;
+    fill: #fff;
+  }
+  
+  .button:hover {
+    background: skyblue;
+  }
+  
+  .button:hover .button__text {
+    color: transparent;
+  }
+  
+  .button:hover .button__icon {
+    width: 148px;
+    transform: translateX(0);
+  }
+  
+  .button:active .button__icon {
+    background-color: snow;
+  }
+  
+  .button:active {
+    border: 1px solid snow;
+  }
